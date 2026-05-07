@@ -1,0 +1,49 @@
+
+
+body{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+font-size: 30px;
+font-weight: bold;
+}
+a{
+    color: rgb(221, 236, 8);
+    font-size: 25px;
+}
+img{
+    min-width: 100%;
+    max-width: 100%;
+    
+}
+
+
+header{
+    background-color: rgb(42, 2, 243);
+    color: rgb(96, 194, 11);
+    padding: 1px;
+}
+.menu-flex{
+    display: flex ;
+    justify-content: space-between;
+}
+
+
+
+.large-text{
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+.main-flex-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 50px;
+}
+.card{
+    background-color: rgb(77, 166, 169);
+    width: 30%;
+    padding: 10px;
+    border-radius: 10px;
+}

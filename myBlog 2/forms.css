@@ -1,0 +1,30 @@
+body{
+    font-family: Arial;
+    color: rgb(43, 246, 7);
+    font-size: larger;
+}
+.form-container{
+    background-color: rgb(13, 2, 229);
+    padding: 40px;
+    max-width: 80%;
+}
+.input-container{
+    display:flex;
+    flex-direction:row;
+    margin-bottom: 30px;
+    
+}
+.input-container input{
+    width: 40%;
+    padding: 5px;
+}
+.input-container label{
+    width: 13%;
+}
+
+.btn{
+    background-color: rgb(111, 109, 109);
+    color: rgb(247, 244, 244);
+    border: none;
+    padding: 10px;
+}
